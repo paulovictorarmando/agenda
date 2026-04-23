@@ -1,0 +1,8 @@
+POST /api/usuarios/
+{
+    "username": "johndoe",
+    "email": "john@example.com",
+    "first_name": "John",
+    "last_name": "Doe",
+    "password": "minha_senha_secreta"
+}
