@@ -23,22 +23,22 @@ class ContatoTests(APITestCase):
         self.assertEqual(res_login.status_code, status.HTTP_200_OK)
         token = res_login.data['access']
         contacto1 = {
-            'nome': 'Concato 1',
+            'nome': 'Contacto 1',
             'email': 'contacto1@example.com',
             'telefone': '123456789',
         }
         contacto2 = {
-            'nome': 'Concato 2',
+            'nome': 'Contacto 2',
             'email': 'contacto2@example.com',
             'telefone': '987654321',
         }
         contacto3 = {
-            'nome': 'Concato 3',
+            'nome': 'Contacto 3',
             'email': 'contacto3@example.com',
             'telefone': '555555555',
         }
         contacto4 = {
-            'nome': 'Concato 4',
+            'nome': 'Contacto 4',
             'email': 'contacto4@example.com',
             'telefone': '444444444',
         }

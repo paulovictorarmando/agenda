@@ -1,8 +1,7 @@
-POST /api/usuarios/
+POST /api/users/register/
 {
     "username": "johndoe",
     "email": "john@example.com",
-    "first_name": "John",
-    "last_name": "Doe",
+    "name": "John Doe",
     "password": "minha_senha_secreta"
 }

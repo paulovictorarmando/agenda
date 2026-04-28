@@ -21,7 +21,7 @@ class UsuarioViewSet(ModelViewSet):
     def list(self, request, *args, **kwargs):
         if not request.user.is_staff:
             return Response(
-                {"error": "forbiden"},
+                {"error": "forbidden"},
                 status=status.HTTP_403_FORBIDDEN
             )
         return super().list(request, *args, **kwargs)
