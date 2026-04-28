@@ -9,5 +9,5 @@ urlpatterns = [
     path('users/', include('users.urls')),
     path('contactos/', include('contactos.urls')),
     path('auth/login/', TokenObtainPairView.as_view()),
-    path('auth/refrsh/', TokenRefreshView.as_view()),
+    path('auth/refresh/', TokenRefreshView.as_view()),
 ]

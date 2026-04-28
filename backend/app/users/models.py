@@ -7,3 +7,6 @@ class Usuario(AbstractUser):
     #is_staff = models.BooleanField(default=False)
     name = models.CharField(max_length=150, blank=False, null=False)
     email = models.EmailField(blank=False, null=False, unique=True)
+    
+    class Meta:
+        ordering = ['-id']

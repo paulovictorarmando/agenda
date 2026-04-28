@@ -5,3 +5,4 @@ class ContatoSerializer(serializers.ModelSerializer):
     class Meta:
         model = Contato
         fields = ['id', 'nome', 'email', 'telefone']
+    
