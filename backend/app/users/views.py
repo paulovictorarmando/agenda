@@ -2,7 +2,6 @@ from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.viewsets import ModelViewSet
 from .models import Usuario
-from api.permissions import IsAdminOrSelf
 from .serializers import UsuarioSerializer
 from rest_framework.decorators import action
 
@@ -11,7 +10,7 @@ from rest_framework.permissions import IsAuthenticated, AllowAny
 class UsuarioViewSet(ModelViewSet):
     queryset = Usuario.objects.all()
     serializer_class = UsuarioSerializer
-    permission_classes = [IsAuthenticated, IsAdminOrSelf]
+    permission_classes = [IsAuthenticated]
 
     @action(detail=False, methods=["get"])
     def me(self, request):
