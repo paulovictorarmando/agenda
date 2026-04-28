@@ -4,6 +4,7 @@ __pycache__/
 *.pyo
 *.pyd
 .env
+backend/env/
 
 # Django
 db.sqlite3
@@ -23,8 +24,3 @@ out/
 # IDE
 .vscode/
 .idea/
-
-backend/env/
-.env
-node_modules/
-.next/
